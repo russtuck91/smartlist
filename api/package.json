@@ -21,7 +21,7 @@
     "@seiren/mongoutils": "^1.0.2",
     "@sentry/node": "~7.56.0",
     "@sentry/profiling-node": "1.1.2",
-    "agenda": "^3.0.0",
+    "agenda": "^6.2.9",
     "analytics": "^0.7.13",
     "body-parser": "^1.20.1",
     "connect-mongo": "^3.2.0",
