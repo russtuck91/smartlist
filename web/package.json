@@ -28,7 +28,7 @@
     "classnames": "^2.2.6",
     "compress-create-react-app": "^1.4.4",
     "customize-cra": "^0.9.1",
-    "formik": "^1.5.1",
+    "formik": "^2.4.9",
     "history": "^4.7.2",
     "lodash": "^4.18.0",
     "moment": "^2.29.4",
