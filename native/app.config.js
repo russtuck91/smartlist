@@ -8,7 +8,7 @@ export default (() => {
         'expo': {
             'name': `Smartlist Music${APP_VARIANT ? ` - ${APP_VARIANT}` : ''}`,
             'slug': 'smartlist-music',
-            'version': '1.6.0',
+            'version': '1.6.1',
             'orientation': 'portrait',
             'icon': './assets/images/icon.png',
             'scheme': 'smartlist-music',
