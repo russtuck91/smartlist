@@ -13,7 +13,21 @@ Create playlists based on rules set to whatever you want - Artist, Album, Genre,
 Built in all-Javascript MERN stack - MongoDB, Express, React, and Node.js. Also with Typescript.
 
 
-## Run locally over HTTPS
+## Local Development
+
+### Start MongoDB server
+
+I.e., on ChromeOS Linux: `sudo service mongod start`
+
+### Run Server
+
+`npm run dev:api`
+
+### Run Client
+
+`npm run dev:web`
+
+### Run locally over HTTPS
 
 [Local certificate setup](https://web.dev/articles/how-to-use-local-https)
 
