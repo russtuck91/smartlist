@@ -1,5 +1,5 @@
 import { brandGreen } from './constants/theme.js';
-
+import { version } from './package.json';
 
 export default (() => {
     const APP_VARIANT = process.env.APP_VARIANT;
@@ -8,7 +8,7 @@ export default (() => {
         'expo': {
             'name': `Smartlist Music${APP_VARIANT ? ` - ${APP_VARIANT}` : ''}`,
             'slug': 'smartlist-music',
-            'version': '1.6.1',
+            'version': version,
             'orientation': 'portrait',
             'icon': './assets/images/icon.png',
             'scheme': 'smartlist-music',
